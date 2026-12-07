@@ -1,0 +1,7 @@
+*.exe
+*.pdb
+resolution-preferences.xml
+resolution-preferences.xml.tmp
+.vs/
+obj/
+bin/
