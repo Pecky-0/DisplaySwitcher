@@ -33,6 +33,7 @@ class DisplayWindow : Form {
  }
  class Choice { public int W,H; public override string ToString(){return W+" × "+H;} }
  public DisplayWindow(){
+  Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
   Text="显示器分辨率助手"; ClientSize=new Size(640,445); MinimumSize=new Size(656,484); StartPosition=FormStartPosition.CenterScreen;
   Font=new Font("Microsoft YaHei UI",10); BackColor=Color.FromArgb(246,248,252); AutoScaleMode=AutoScaleMode.Dpi;
   var title=new Label {Text="显示器分辨率助手",Font=new Font(Font.FontFamily,20,FontStyle.Bold),Location=new Point(28,24),Size=new Size(550,42)};
@@ -110,6 +111,7 @@ class DisplayWindow : Form {
   SetProcessDPIAware();Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);Application.Run(new DisplayWindow());
  }
 }
+
 
 
 

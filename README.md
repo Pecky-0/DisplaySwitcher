@@ -2,6 +2,8 @@
 
 一个轻量的 Windows 桌面工具：选择显示器，一键调整分辨率或还原至最高分辨率，同时自动设置各活动屏幕的最高刷新率。适合游戏前后切换桌面显示模式。
 
+![DisplaySwitcher](assets/DisplaySwitcher.png)
+
 ## 功能
 
 - 随时选择显示器，支持刷新设备列表。
@@ -66,3 +68,9 @@ LICENSE                MIT 许可证
 ## 许可证
 
 使用 [MIT License](LICENSE)，允许使用、修改和再分发。
+
+## 桌面图标
+
+EXE 已内置多尺寸图标。右键 EXE，选择“发送到 → 桌面快捷方式”即可使用。已有快捷方式可在属性中选择 `assets/DisplaySwitcher.ico` 更换图标。
+
+图标源文件位于 assets，运行 build-icon.ps1 可重新生成 PNG 和 ICO；再运行 build.ps1 将图标嵌入 EXE。
