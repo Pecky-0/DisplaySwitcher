@@ -1,4 +1,4 @@
-# DisplaySwitcher · 显示器分辨率助手
+﻿# DisplaySwitcher · 显示器分辨率助手
 
 一个轻量的 Windows 桌面工具：选择显示器，一键调整分辨率或还原至最高分辨率，同时自动设置各活动屏幕的最高刷新率。适合游戏前后切换桌面显示模式。
 
@@ -10,6 +10,13 @@
 - 一键还原所选屏幕的最高分辨率，不限定 1080p、2K 或 4K。
 - 所有活动屏幕使用对应分辨率下的最高逐行刷新率。
 - 点击直接生效，无二次确认或定时回退；应用失败时尝试恢复原设置。
+
+
+## 下载
+
+[下载 Windows EXE](https://github.com/Pecky-0/DisplaySwitcher/releases/latest/download/DisplaySwitcher.exe) · [全部版本与校验文件](https://github.com/Pecky-0/DisplaySwitcher/releases)
+
+下载后直接运行，无需安装。
 
 ## 使用
 
